@@ -1,0 +1,8 @@
+[apklander]
+name=APKLander
+baseurl=https://drazere.github.io/apklander-packages/fedora/$releasever/$basearch
+gpgkey=https://drazere.github.io/apklander-packages/apklander.asc
+gpgcheck=1
+repo_gpgcheck=1
+# A new version of Fedora can be there before the packages for it.
+skip_if_unavailable=1
