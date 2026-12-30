@@ -1,0 +1,14 @@
+Types: deb
+URIs: https://drazere.github.io/apklander-packages/deb
+Suites: ./
+Architectures: amd64
+Signed-By:
+ -----BEGIN PGP PUBLIC KEY BLOCK-----
+ .
+ mDMEazN2NRYJKwYBBAHaRw8BAQdA12KKOUQDja6s91wv2dAtAIBt1dh7MD1rtsNM
+ JCX2/JW0EkFQS0xhbmRlciBwYWNrYWdlc4iQBBMWCgA4FiEEttwpxtmM7hIFqxdX
+ FDNV2fnqPZYFAmszdjUCGwMFCwkIBwIGFQoJCAsCBBYCAwECHgECF4AACgkQFDNV
+ 2fnqPZYh7AD/V67YcG1PcAshx2QYE1WOoKQFtlpWPnwm711hlk2LD9UBAKuz/Xj3
+ posCCe9OyGux8Ck7f/hhrUxLRwxgldck4dQL
+ =InHA
+ -----END PGP PUBLIC KEY BLOCK-----

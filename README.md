@@ -32,10 +32,32 @@ fingerprint has to be `B6DC29C6D98CEE1205AB1757143355D9F9EA3D96`.
 
 To remove it again, uninstall the packages and delete `/etc/yum.repos.d/apklander.repo`.
 
-## Other systems
+## Debian 13
 
-Packages for Debian and Ubuntu are in the
-[releases of APKLander](https://github.com/drazere/APKLander/releases/latest). They don't update by themselves yet.
+Waydroid is in Debian's [backports](https://backports.debian.org/Instructions/), so the first command adds those:
+
+```sh
+echo 'deb http://deb.debian.org/debian trixie-backports main' | sudo tee /etc/apt/sources.list.d/backports.list
+sudo wget -O /etc/apt/sources.list.d/apklander.sources https://drazere.github.io/apklander-packages/deb/apklander.sources
+sudo apt update
+sudo apt install apklander-settings
+```
+
+The second command adds the repository, together with the key that signs it. The last one installs APKLander with its
+settings panel. For APKLander without the panel, run `sudo apt install --no-install-recommends apklander` instead.
+
+To remove it again, uninstall the packages and delete `/etc/apt/sources.list.d/apklander.sources`.
+
+## Ubuntu 26.04 and 26.10
+
+On 26.04, first add [Waydroid's own repository](https://docs.waydro.id/usage/install-on-desktops). Then it's the same as
+on Debian, without the backports:
+
+```sh
+sudo wget -O /etc/apt/sources.list.d/apklander.sources https://drazere.github.io/apklander-packages/deb/apklander.sources
+sudo apt update
+sudo apt install apklander-settings
+```
 
 ## Source code
 
