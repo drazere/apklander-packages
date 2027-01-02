@@ -1,19 +1,19 @@
 Package: apklander-settings
 Architecture: amd64
-Version: 0.1.4-1
+Version: 0.1.5-1
 Priority: optional
 Section: utils
 Source: apklander
 Maintainer: drazere <https://github.com/drazere>
-Installed-Size: 881
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.6.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), apklander (= 0.1.4-1), qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-qqc2desktopstyle | qml-module-org-kde-qqc2desktopstyle, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-window, kde-style-breeze, kf6-breeze-icon-theme | breeze-icon-theme, qt6-svg-plugins, qt6-wayland
+Installed-Size: 937
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.6.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), apklander (= 0.1.5-1), qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-qqc2desktopstyle | qml-module-org-kde-qqc2desktopstyle, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-window, kde-style-breeze, kf6-breeze-icon-theme | breeze-icon-theme, qt6-svg-plugins, qt6-wayland
 Recommends: xdg-desktop-portal
-Filename: ./apklander-settings_0.1.4-1_amd64.deb
-Size: 208968
-MD5sum: 3764bdf8989b2e009f2d662f86b0e67c
-SHA1: 94795bda1ee15ca17c9efa3d01655f304667ac37
-SHA256: 45a04c600b2bf007db14d95b87c511e0001ed3172d760dea8062ccc4ba473242
-SHA512: ea03041b6a9ecf16c6dc43f012ca2f324d654e29c5cf46d7fbb8568c91870e7dfcc58fd64e2abb446c1cf0bc60e6f0d22ac27786f1ba0424fc971d9ca1e1db43
+Filename: ./apklander-settings_0.1.5-1_amd64.deb
+Size: 219700
+MD5sum: 6ee82237abd1e90726f87c2b7da42aea
+SHA1: 8effbdc3982afe1ec050f2031cd5d6f840a768b0
+SHA256: 673a24ca3477f17df60d35fc74f26d0951c338dc218a04c3e71dbb088819fd0e
+SHA512: df14b50db8141f223b9566890a70893e70db6c07f7aa252f7e0a7645625dc373e13756ef40e59c5621054e4f196e41302dae70b112c6ddfbc184ddc07f63ebf0
 Homepage: https://github.com/drazere/APKLander
 Description: Settings for APKLander
  Chooses what Android apps can use of the computer, how they look and when
@@ -21,19 +21,19 @@ Description: Settings for APKLander
 
 Package: apklander
 Architecture: amd64
-Version: 0.1.4-1
+Version: 0.1.5-1
 Priority: optional
 Section: utils
 Maintainer: drazere <https://github.com/drazere>
-Installed-Size: 5355
+Installed-Size: 7518
 Depends: init-system-helpers (>= 1.52), libc6 (>= 2.39), libgcc-s1 (>= 4.2), waydroid (>= 1.6), curl, dbus-user-session | dbus-x11, libx11-data, polkitd, unzip
 Recommends: apklander-settings
-Filename: ./apklander_0.1.4-1_amd64.deb
-Size: 1806404
-MD5sum: dcc038fdd8baa1711e055b8d69c2c1fa
-SHA1: 4b7d41883e6ff7602c1a3c77fd499080b7444380
-SHA256: ca9095140dfa2c47ef0dd071e1bdf30ab6774198fb6a27b5fddb5e8f6c44fb57
-SHA512: f11dbab9970a293dbb06a119af845d33960f40e90a3bcc853ab4a481f289ae42e69e7c59683eec923ce982fe4957fc3d067ce3b8c11da2392bfa199a298a7d85
+Filename: ./apklander_0.1.5-1_amd64.deb
+Size: 2546148
+MD5sum: 74c13c065a8091ff6fa4f776a70e2c13
+SHA1: 3c349d002e387f6379d79828d30c6c6d35e51ab3
+SHA256: cc6c71d67a8970cf446ea28ae83679bcc9a22b8c9d5905897585c51a197d0569
+SHA512: a47a3c93dd6bc23eecda823241044ba059971743f68c52bf7168c1bab42fdb73ac047cd0335f5c2142fa7a47d58d8c12f88e3e0155b2fb8c5c300874b8bd5620
 Homepage: https://github.com/drazere/APKLander
 Description: Android apps as normal Linux windows
  Runs Android apps on a Wayland desktop, each in a window of its own, with its
